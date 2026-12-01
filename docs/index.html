@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Thử nhường đường ngay trên một sa hình, luyện xử lý tình huống đi học và tập kiểm chứng thông tin giao thông. Hoàn thành ba phần để nhận giấy chứng nhận học tập.">
+  <meta name="theme-color" content="#f7f4ed">
+  <link rel="icon" href="data:,">
+  <title>Dừng hình ở ngã tư · Sổ thực hành đi đường</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Đến nội dung</a>
+  <header class="topbar">
+    <div class="shell navigation">
+      <a class="brand" href="#thi"><span class="brand-icon" aria-hidden="true"></span>Dừng hình ở ngã tư</a>
+      <nav aria-label="Điều hướng chính">
+        <a href="#thi" data-route="thi">Sân thực hành</a>
+        <a href="#so-tay" data-route="so-tay">Bảng tra nhanh</a>
+      </nav>
+      <a class="button small header-action" href="#lam-bai">Vào bài học <span aria-hidden="true">→</span></a>
+    </div>
+  </header>
+  <main id="main" class="shell" tabindex="-1">
+    <section id="home" data-view="thi">
+      <header class="lesson-heading">
+        <h1>Ngã tư trước cổng trường</h1>
+        <p class="intro">Em đang đi thẳng qua ngã tư gần trường. Một ô tô đến từ bên phải. Nhìn biển bên đường rồi quyết định xem xe nào nên chờ.</p>
+      </header>
+      <div class="workbench">
+        <figure class="road-plate">
+          <figcaption class="plate-heading"><strong>Sa hình nhìn từ trên cao</strong>
+            <span class="plate-legend"><span><i class="legend rider"></i>Xe em</span><span><i class="legend car"></i>Ô tô</span></span>
+          </figcaption>
+          <div id="hero-scene" class="scene"></div>
+          <div class="variant-strip" role="group" aria-label="Chọn cách đặt biển ở ngã tư">
+            <button type="button" data-demo-variant="equal" aria-pressed="true">Lượt 1 · Biển tam giác</button>
+            <button type="button" data-demo-variant="priority" aria-pressed="false">Lượt 2 · Đổi sang biển hình thoi</button>
+          </div>
+        </figure>
+        <section class="decision" aria-labelledby="demo-prompt">
+          <h2 id="demo-prompt">Em xử lý thế nào?</h2>
+          <p class="scene-conditions">Ở đây không có đèn tín hiệu, người điều khiển giao thông hay vòng xuyến.</p>
+          <div class="demo-choices" role="group" aria-labelledby="demo-prompt">
+            <button type="button" data-demo-choice="me" aria-pressed="false">Em nhường ô tô</button>
+            <button type="button" data-demo-choice="car" aria-pressed="false">Ô tô nhường em</button>
+            <button type="button" data-demo-choice="unsafe" aria-pressed="false">Cứ đi ngay</button>
+          </div>
+          <p id="demo-feedback" role="status"></p>
+          <details class="sign-help"><summary>Nhìn kỹ biển báo</summary><p id="demo-sign"></p></details>
+        </section>
+      </div>
+      <section class="course-note" aria-labelledby="course-title">
+        <div>
+          <h2 id="course-title">Học tiếp trên đường đến trường</h2>
+          <p>20 câu về quy tắc đi xe, 10 sa hình và 10 bài đăng để kiểm chứng. Hoàn thành cả ba phần, em có thể in giấy chứng nhận học tập mang tên mình.</p>
+        </div>
+        <div class="course-actions">
+          <a class="button primary" id="start-link" href="#lam-bai">Vào bài học 40 câu <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="#so-tay">Mở bảng tra nhanh</a>
+        </div>
+      </section>
+    </section>
+    <section id="guide" data-view="so-tay" hidden>
+      <div class="page-heading"><p class="eyebrow">Sổ thực hành đi đường</p><h1>Bảng tra nhanh khi đi xe gắn máy</h1>
+        <p class="intro">Chọn dòng giống tình huống em đang thắc mắc. Em cũng có thể in một bản để cùng lớp xem lại.</p>
+        <button class="button small screen-only" id="print-guide" type="button">In / Lưu PDF</button>
+      </div>
+      <dl class="guide-list panel">
+        <div><dt>Xe 50 phân khối</dt><dd>Đủ 16 tuổi và đáp ứng điều kiện điều khiển xe gắn máy. Xe xăng phải có dung tích tối đa 50 cm³ <strong>và</strong> vận tốc thiết kế tối đa 50 km/h, xe điện tối đa 4 kW và 50 km/h. Xe thuộc loại xe gắn máy được miễn giấy phép lái xe.</dd></div>
+        <div><dt>Trước khi chạy xe</dt><dd>Cả hai người đội mũ và cài quai. Thông thường chỉ chở một người. Mang giấy đăng ký xe và chứng nhận bảo hiểm trách nhiệm dân sự còn hiệu lực.</dd></div>
+        <div><dt>Đường không có biển tốc độ</dt><dd>Xe gắn máy chạy tối đa 40 km/h. Đi chậm hơn khi cần để kịp xử lý, nhất là gần cổng trường hoặc chỗ khuất.</dd></div>
+        <div><dt>Đèn và vạch dừng</dt><dd>Đèn đỏ thì dừng. Khi đèn chuyển vàng, dừng trước vạch. Xe đang ở trên hoặc đã qua vạch được đi tiếp. Đèn xanh vẫn phải nhường người đang qua đường.</dd></div>
+        <div><dt>Hai đường cùng cấp</dt><dd>Hai đường ngang quyền ưu tiên, không có người điều khiển giao thông, đèn tín hiệu hay báo hiệu vòng xuyến. Giảm tốc, nhìn các hướng và nhường xe đến từ bên phải.</dd></div>
+        <div><dt>Đường nhánh, đường chính</dt><dd>Từ đường nhánh hoặc đường không ưu tiên, nhường xe trên đường chính hoặc đường ưu tiên từ mọi hướng.</dd></div>
+        <div><dt>Vòng xuyến có biển báo</dt><dd>Giảm tốc, nhường xe đến từ bên trái và chờ khoảng trống an toàn để vào.</dd></div>
+        <div><dt>Điện thoại và rượu bia</dt><dd>Cần dùng điện thoại thì dừng ở nơi được phép. Đã uống rượu bia, chọn người tỉnh táo chở về hoặc dùng phương tiện khác.</dd></div>
+      </dl>
+      <aside class="panel verify-guide">
+        <h2>Kiểm chứng trước khi chia sẻ</h2>
+        <p>Chỉ ra điều bài đăng khẳng định. Mở nguồn gốc và so ngày, địa điểm, phạm vi áp dụng. Với clip va chạm, xem phần trước và sau khoảnh khắc được trích. Nếu dữ kiện còn thiếu, nói rõ phần cần kiểm tra thêm.</p>
+        <a class="text-link" href="https://baoxaydung.vn/cong-an-thanh-hoa-thong-tin-vu-nu-sinh-truong-y-bi-khoi-to-sau-tngt-192261111161833101.htm" target="_blank" rel="noopener noreferrer">Thông tin được công bố về vụ giao lộ ở Thanh Hóa ↗</a>
+      </aside>
+      <p class="sources">Căn cứ <a href="https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf" target="_blank" rel="noopener noreferrer">Luật TTATGT đường bộ, 55/VBHN-VPQH</a> · <a href="https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-74-2026-vbhn-tt-bxd-470578.htm" target="_blank" rel="noopener noreferrer">Quy định tốc độ, 74/2026/VBHN-TT-BXD</a></p>
+    </section>
+    <section data-view="lam-bai" hidden>
+      <div id="play"><p class="muted">Đang mở bài kiểm tra…</p></div>
+    </section>
+    <section id="certificate-view" data-view="chung-nhan" hidden>
+      <div class="certificate-actions screen-only">
+        <a class="text-link" href="#lam-bai">← Về kết quả</a>
+        <button type="button" id="print-certificate" class="button primary">In / Lưu PDF <span aria-hidden="true">↗</span></button>
+      </div>
+      <article class="certificate" aria-labelledby="certificate-title">
+        <div class="certificate-border">
+          <p class="eyebrow">Học đường · Học từ đường</p>
+          <h1 id="certificate-title" tabindex="-1">Giấy chứng nhận học tập</h1>
+          <p class="certificate-subtitle">An toàn giao thông trên đường đến trường</p>
+          <p class="certificate-recipient">Trao cho</p>
+          <p id="certificate-name"></p>
+          <p id="certificate-class" dir="auto"></p>
+          <p id="certificate-school" dir="auto"></p>
+          <p class="certificate-description">Đã hoàn thành ba phần học dành cho học sinh dưới 18 tuổi về cách áp dụng quy tắc đi xe, xử lý tình huống qua sa hình và kiểm chứng thông tin giao thông.</p>
+          <dl id="certificate-scores" class="score-grid"></dl>
+          <p id="certificate-date"></p>
+          <p class="certificate-issuer">Chứng nhận học tập do dự án Học đường · Học từ đường phát hành.</p>
+        </div>
+      </article>
+    </section>
+    <p class="notice" id="notice" role="status" hidden></p>
+  </main>
+  <footer class="shell footer"><a class="brand footer-brand" href="#thi">Dừng hình ở ngã tư</a><span>Học đường · Học từ đường</span></footer>
+  <noscript><p class="shell">Bật JavaScript để làm bài và xem giấy chứng nhận học tập.</p></noscript>
+</body>
+</html>
